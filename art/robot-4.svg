@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="The robot now has taste.">
+<style>.s{filter:drop-shadow(0 3px 4px rgba(12,16,34,.3))}.beat{animation:beat 1.1s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 60%}@keyframes beat{0%,40%,100%{transform:scale(1)}15%{transform:scale(1.22)}28%{transform:scale(1.06)}}.wave{animation:wave 2.2s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:0 50%}@keyframes wave{from{transform:skewY(-5deg)}to{transform:skewY(6deg)}}.bob{animation:bob 2.4s ease-in-out infinite alternate}@keyframes bob{to{transform:translateY(-3px)}}.blink{animation:blink 4.6s infinite;transform-box:fill-box;transform-origin:center}@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="page"><rect width="240" height="240" rx="0"/></clipPath>
+<g clip-path="url(#page)"><path class="s" d="M223.7 104.7Q228.5 122 224.4 139.5Q220.2 157 208.7 170.6Q197.2 184.1 182.2 192.4Q167.3 200.6 151.6 204.8Q136 208.9 119.8 209.9Q103.7 210.9 87.1 207.5Q70.6 204.1 55.7 194.9Q40.9 185.8 30.9 171.2Q21 156.6 18.1 139.3Q15.2 122 19.3 105.1Q23.4 88.2 33.2 74.1Q43 60 56.9 50.1Q70.9 40.3 87.1 35.9Q103.4 31.4 119.9 32.2Q136.4 33 152 37.9Q167.6 42.9 181.9 51.8Q196.2 60.6 207.5 74Q218.9 87.5 223.7 104.7z" fill="#1b1b4b"/><path class="s" d="M207.1 107.5Q211.1 122 207.7 136.7Q204.2 151.4 194.5 162.8Q184.8 174.2 172.3 181.1Q159.7 188 146.6 191.5Q133.4 195 119.9 195.8Q106.3 196.6 92.4 193.8Q78.5 191 66 183.3Q53.5 175.6 45.2 163.3Q36.8 151.1 34.4 136.5Q32 122 35.4 107.8Q38.9 93.6 47.1 81.8Q55.3 69.9 67 61.6Q78.7 53.4 92.4 49.7Q106 45.9 119.9 46.6Q133.7 47.2 146.8 51.4Q159.9 55.6 172 63Q184 70.4 193.5 81.7Q203 93 207.1 107.5z" fill="#42426a"/><path class="s" d="M188.4 110.6Q191.6 122 188.9 133.6Q186.2 145.1 178.5 154.1Q170.9 163 161.1 168.5Q151.2 173.9 140.9 176.6Q130.5 179.4 119.9 180Q109.2 180.6 98.3 178.4Q87.4 176.2 77.6 170.1Q67.8 164.1 61.2 154.5Q54.6 144.8 52.7 133.4Q50.8 122 53.5 110.9Q56.2 99.7 62.7 90.4Q69.2 81.1 78.4 74.6Q87.6 68.1 98.3 65.2Q109 62.2 119.9 62.7Q130.8 63.2 141.1 66.5Q151.4 69.8 160.8 75.7Q170.3 81.5 177.8 90.3Q185.3 99.2 188.4 110.6z" fill="#696988"/><g transform="translate(120 196) scale(1.08)"><g stroke-linecap="round" stroke-linejoin="round" fill="none">
+
+
+<path d="M-13-16V-5M13-16V-5" stroke="#1a2238" stroke-width="10"/><path d="M-19-3h12M8-3h12" stroke="#1a2238" stroke-width="8"/>
+<path d="M-28-56q-17 10-12 30" stroke="#c22f1a" stroke-width="10"/><circle cx="-39" cy="-22" r="7" fill="#1a2238"/>
+<path d="M28-56q17 10 12 30" stroke="#c22f1a" stroke-width="10"/><circle cx="39" cy="-22" r="7" fill="#1a2238"/>
+<path class="s" d="M-31-22V-47a31 28 0 0 1 62 0V-22a10 10 0 0 1-10 10H-21a10 10 0 0 1-10-10z" fill="#f0442b"></path>
+<path d="M-24-58l9 7-5 7 8 6" stroke="#c22f1a" stroke-width="3"/>
+<rect x="-2" y="-27" width="25" height="5" rx="2" fill="#1a2238"/><path d="M1-25h19v21l-3-3-3 3-3-3-3 3-3-3-4 3z" fill="#f3f5f7"/><path d="M5-19h3m4 0h4M5-13h6m4 0h1" stroke="#a93a28" stroke-width="2.500"/>
+<path class="beat" d="M0-34c-15-9-12-20-5-20 3 0 5 3 5 5 0-2 2-5 5-5 7 0 10 11-5 20z" fill="#ffc42e"/>
+<rect class="s" x="-26" y="-113" width="52" height="45" rx="13" fill="#f0442b"/><rect x="-19" y="-107" width="38" height="25" rx="9" fill="#1a2238"/><g class="blink"><circle cx="2" cy="-94" r="10.500" fill="#f3f5f7"/><circle cx="5" cy="-94" r="5" fill="#1a2238"/></g>
+<path d="M-8-77q8 7 17 0" stroke="#1a2238" stroke-width="3.500"/><path d="M1-74.500h7q0 7-3.500 7t-3.500-7z" fill="#f28aa5"/>
+
+
+</g></g></g>
+</svg>

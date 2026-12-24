@@ -1,29 +1,29 @@
-name: Run the lineup
+name: Redraw the hills
 
 on:
   schedule:
     - cron: '53 18 * * *' # 00:23 in India
   push:
-    paths: [art/*.mjs, art/letters.json, .github/workflows/lineup.yml]
+    paths: [art/*.mjs, art/letters.json, .github/workflows/expedition.yml]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  lineup:
+  hills:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - name: Score the last year and draw the oddest days
-        run: node art/lineup.mjs
+      - name: Draw one hill for each month of public commits
+        run: node art/expedition.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
-      - name: Save the pictures if they changed
+      - name: Save the picture if it changed
         run: |
           git add art
           git diff --cached --quiet && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit --message 'Run the lineup'
+          git commit --message 'Redraw the hills'
           git push
