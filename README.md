@@ -1,100 +1,282 @@
 <p>
 <a href="https://aryanshr.github.io/">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="art/lineup-narrow-dark.svg">
-    <source media="(max-width: 640px)" srcset="art/lineup-narrow-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="art/lineup-wide-dark.svg">
-    <img width="100%" src="art/lineup-wide-light.svg" alt="Aryan Shrivastav. A police lineup of burglars in striped jumpers. Each one is a day I pushed code, with one stripe for each commit. A torch settles on the oddest day, which puts its hands up.">
+    <source media="(max-width: 640px)" srcset="art/expedition-narrow.svg">
+    <img width="100%" src="art/expedition-wide.svg" alt="Aryan Shrivastav. Here be robots. An explorer in a yellow jacket and a broken red robot stand where a range of paper hills ends and a blank map begins.">
   </picture>
 </a>
 </p>
 
-**I build fraud models for banks. This one only watches me.**
+**Where the old maps ran out, the story goes, they wrote "here be dragons". My unknown was full of robots.**
 
-Each suspect is a day I pushed code in public. One stripe is one commit, and tired eyes mean I was still up after midnight. Every night [a small Isolation Forest](art/lineup.mjs), the kind of model I use at work, goes through all of those days and points at the one that looks least like me. The suspect on the right is always my latest day.
+I started out shooting them in a college game. Now I build them. This page is the map of how I got from one to the other. Each project is a chapter, with the hurdle in it and what it taught me. I took one broken robot along from the first chapter, and it learns something in every one.
 
-I'm a Project Engineer (SDE-2) and AI Initiative Lead at Winjit in Pune, India. I build mobile banking, payments and AI tools there, mostly in private repos. I'm open to AI and ML engineer roles.
+The hills up there are real. Each is a month in which I pushed public code, and more commits make a taller hill. [A small script](art/expedition.mjs) redraws them every night.
+
+I'm a Project Engineer (SDE-2) and AI Initiative Lead at Winjit in Pune, India, and I'm open to AI and ML engineer roles.
 
 **[Website](https://aryanshr.github.io/)** · **[Résumé](https://aryanshr.github.io/resume.html)** · **[LinkedIn](https://www.linkedin.com/in/aryanshrivastav/)** · **[Email](mailto:aryanshrivastav603@gmail.com)**
 
-## Rob this bank
+## Learning to walk
+
+NIT Goa, 2020 to 2024.
+
+### 1. Rust Beach
 
 <p>
-<a href="https://aryanshr.github.io/">
+<a href="https://github.com/AryanShr/RoboSlayer">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="art/inside-job-still.webp">
-    <img width="100%" src="art/inside-job.webp" alt="A burglar climbs down a rope through a cutaway toy bank, one floor at a time. The front desk stamps NOPE on a photo of a face, a glowing forest tells a human from a bot, and the payments floor pays once for five identical requests.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/roboslayer-still.webp">
+    <img width="100%" src="art/roboslayer.webp" alt="RoboSlayer being played. A boy in black and white runs, jumps and shoots at golden robots that come in from both sides.">
   </picture>
 </a>
 </p>
 
-**My résumé is a bank, and you have written permission to break in.**
+<img align="right" width="132" src="art/robot-1.svg" alt="The robot, now with a heartbeat.">
 
-Scrolling lowers you down ten floors. Most of them are toy copies of systems I've built, and they try to catch you. The front desk spots a fake phone, the payments floor won't pay twice, and the forest is a real fraud model that trains in your browser on how you move. It runs on WebGL2 without a 3D library, and the clip above is the site itself.
+**[RoboSlayer](https://github.com/AryanShr/RoboSlayer)**, a side-scrolling shooter. C and SDL2, 2022.
 
-**[Break in](https://aryanshr.github.io/)** or [see how it works](https://github.com/AryanShr/aryanshr.github.io)
+**The hurdle.** Everything moves at once, and all of it shoots at you.
 
-## 1,900 drawers, no labels
+**What I did.** I used no game engine, so I wrote the gravity, the bullets and the sprite animation myself. You have five hearts, and a robot takes three hits.
+
+**What it taught me.** A world that looks alive is one loop. Read what changed, update it, draw it, and go round again.
+
+*The robot gets a heartbeat.*
+
+<br clear="both">
+
+### 2. The Imaginary Machine
 
 <p>
-<a href="https://aryanshr.github.io/#archive">
+<a href="https://github.com/AryanShr/SIC-assembler">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="art/drawers-narrow-dark.svg">
-    <source media="(max-width: 640px)" srcset="art/drawers-narrow-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="art/drawers-wide-dark.svg">
-    <img width="100%" src="art/drawers-wide-light.svg" alt="A wall of 1,900 identical drawers in 19 cabinets. Someone asks which customers missed a payment right after they changed phones. Four drawers light up, a line joins them, and the SQL appears underneath.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/sic-assembler-still.webp">
+    <img width="100%" src="art/sic-assembler.webp" alt="The assembler at work. The first pass fills a map with labels and addresses. The second pass looks each label up in the map and writes the machine code.">
   </picture>
 </a>
 </p>
 
-**Ask a question in plain English and get the SQL, across 19 databases that nobody ever linked.**
+<img align="right" width="132" src="art/robot-2.svg" alt="The robot, now with instructions it can follow.">
 
-I built this query engine at work. Its 1,900+ tables have no foreign keys, so nothing says how they fit together. It finds the right tables by meaning with pgvector, then walks a graph to work out the joins. There's one drawer up there for each of 1,900 tables. The question and the names are made up, because the real ones aren't mine to show.
+**[SIC assembler](https://github.com/AryanShr/SIC-assembler)**, built with my classmate Aditya. Python, 2022.
 
-**[Open a few drawers](https://aryanshr.github.io/#archive)** in the toy version on my site
+**The hurdle.** It writes code for a computer that only exists in a textbook, and a program can jump to a place it hasn't reached yet.
 
-## Three taxis bid for your ride
+**What I did.** We read every program twice. The first pass gives each label an address. The second translates each line with that map in hand.
+
+**What it taught me.** When you can't solve something in one go, map the ground first and cross it second.
+
+*The robot gets instructions it can follow.*
+
+<br clear="both">
+
+### 3. The Cave of Hands
 
 <p>
-<a href="https://fetch.ai/blog/iitb-techfest-hackai-results">
+<a href="https://github.com/AryanShr/hoverPointer">
   <picture>
-    <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="art/taxis-narrow-dark.svg">
-    <source media="(max-width: 640px)" srcset="art/taxis-narrow-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="art/taxis-wide-dark.svg">
-    <img width="100%" src="art/taxis-wide-light.svg" alt="Someone asks for a ride from the Gateway of India to Juhu Beach. Three Mumbai taxis driven by small robots bid 0.45, 0.35 and 0.55 a kilometre. The cheapest is booked, and the trip lands in a calendar.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/hover-pointer-still.webp">
+    <img width="100%" src="art/hover-pointer.webp" alt="A camera window tracks a pointing hand. Its pointer draws a dashed route across a paper map and plants a flag with every click.">
   </picture>
 </a>
 </p>
 
-**A travel assistant made of small agents that haggle for you. It won HackAI at IIT Bombay.**
+<img align="right" width="132" src="art/robot-3.svg" alt="The robot, now with an eye.">
 
-Tell it where you want to go. One agent plans the trip, three cab agents bid for the ride, and another puts it all in your calendar. The trip and the rates in the picture come from the project itself. My team built it in Python on Fetch.ai's agent network and an OpenAI model.
+**[Hover Pointer](https://github.com/AryanShr/hoverPointer)**, a mouse you move with one finger in the air. Python, OpenCV and MediaPipe, 2022.
 
-The final was on 27 December 2023. When the fraud model at the top of this page first went through my commits, that was the day it picked.
+**The hurdle.** A hand never holds still, so the pointer shook.
 
-**[Read the organisers' write-up](https://fetch.ai/blog/iitb-techfest-hackai-results)**
+**What I did.** The program finds 21 points on the hand in every frame. The pointer then goes only a seventh of the way to the fingertip each time, so the shaking fades and the movement stays. Bring two fingertips together to click.
 
-## Cold cases
+**What it taught me.** Real input is noisy. Smooth it before you act on it.
 
-Older work, mostly from college.
+*The robot gets an eye.* <sub>The hand in the clip is a stand-in from MediaPipe's test photos. The program following it is mine.</sub>
 
-- **[Hover Pointer](https://github.com/AryanShr/hoverPointer)** lets you move the mouse with one finger in the air and click by bringing two together. Python and OpenCV.
-- **[RoboSlayer](https://github.com/AryanShr/RoboSlayer)** is a side-scrolling shooter in C and SDL2. You have five hearts and the robots have guns.
-- **[SIC assembler](https://github.com/AryanShr/SIC-assembler)** turns assembly for a computer that only exists in a textbook into object code.
-- **[Anime recommender](https://github.com/AryanShr/Anime-Recommendation-System)** scrapes nearly 17,000 titles from MyAnimeList so I don't have to choose one.
-- **My final-year project** used GANs, diffusion models and reinforcement learning to mutate malware and find the blind spots in antivirus tools.
+<br clear="both">
 
-## Prior record
+### 4. Seventeen Thousand Stars
 
-<table>
-  <tr><td><b>1st</b></td><td>Capture the Flag, Goa College of Engineering, 2024. Fourteen hours, team of three</td></tr>
-  <tr><td><b>Top 36</b></td><td>of 4,000+ teams at HackRx 4.0, 2023, with a recommender over 500,000+ products</td></tr>
-  <tr><td><b>153rd</b></td><td>ICPC Asia Amritapuri regional, 2024</td></tr>
-  <tr><td><b>1909</b></td><td>LeetCode rating. Knight, 600+ problems solved</td></tr>
-  <tr><td><b>Twice</b></td><td>Extra Miler award at Winjit, 2025, for keeping production up</td></tr>
-</table>
+<p>
+<a href="https://github.com/AryanShr/Anime-Recommendation-System">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/anime-recommender-still.webp">
+    <img width="100%" src="art/anime-recommender.webp" alt="Thousands of stars, one for each title. The view flies to Steins;Gate and then to Cowboy Bebop, and lines join each one to the titles it recommends.">
+  </picture>
+</a>
+</p>
 
-## Known to use
+<img align="right" width="132" src="art/robot-4.svg" alt="The robot, now with taste.">
+
+**[Anime recommender](https://github.com/AryanShr/Anime-Recommendation-System)**. Python and scikit-learn, 2023.
+
+**The hurdle.** There was too much to choose from, and no dataset to choose with.
+
+**What I did.** I collected nearly 17,000 titles from MyAnimeList with five scrapers, threw out more than 5,000 duplicate rows, and matched what was left by genre.
+
+**What it taught me.** Most of a model is its data. Collecting and cleaning took far more code than recommending.
+
+*The robot gets taste.*
+
+<br clear="both">
+
+### 5. Shapeshifter Swamp
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/malware-lab-still.webp">
+    <img width="100%" src="art/malware-lab.webp" alt="Two training runs side by side. With the GAN on its own, the share still caught falls and then sticks at 16 percent. With diffusion noise it falls to 0.06 percent.">
+  </picture>
+</p>
+
+<img align="right" width="132" src="art/robot-5.svg" alt="The robot, now with a skin that changes colour.">
+
+**My final-year research** on malware that rewrites itself. PyTorch, GANs, diffusion and reinforcement learning, 2024.
+
+**The hurdle.** The thing you're looking for changes every time you look.
+
+**What I did.** I trained models to disguise malware, to find the blind spots in the detectors that should catch it. The first one got stuck with 16% of its disguises still caught. Adding diffusion noise to the training brought that to 0.06% on the training data.
+
+**What it taught me.** To defend something, learn how it gets fooled. And when a model stops improving, change how it learns.
+
+*The robot gets a skin that changes colour.*
+
+<br clear="both">
+
+### 6. Flag Ridge
+
+<p>
+  <img width="100%" src="art/ridge.svg" alt="Five snowy peaks with flags. Top 36 at HackRx 4.0, 153rd at the ICPC regional, first at HackAI at IIT Bombay, first at Capture the Flag, and Knight on LeetCode.">
+</p>
+
+<img align="right" width="132" src="art/robot-6.svg" alt="The robot, now with a red scarf.">
+
+**Contests**, against the clock, 2022 to 2024.
+
+**The hurdle.** You never have the time to build what you first imagined.
+
+**What I did.** My team won HackAI at IIT Bombay with a travel assistant made of small agents, where three taxis bid for your ride. [The organisers wrote it up](https://fetch.ai/blog/iitb-techfest-hackai-results). I also came first in a 14-hour Capture the Flag at Goa College of Engineering, made the top 36 of 4,000+ teams at HackRx 4.0, finished 153rd at the ICPC Asia Amritapuri regional, and solved 600+ problems to reach Knight on LeetCode.
+
+**What it taught me.** Get one small thing working end to end, then make it better until the bell.
+
+*The robot gets a red scarf.*
+
+<br clear="both">
+
+## The first real expedition
+
+Winjit, from June 2024. This code is private, so I can show you the map but not the ground.
+
+<p>
+  <img width="100%" src="art/expedition-one.svg" alt="The explorer and the robot walk past water wheels in a river, a rope bridge over a pink canyon, and a cable car in a storm.">
+</p>
+
+### 7. The River That Never Stops
+
+<img align="right" width="132" src="art/robot-7.svg" alt="The robot, now with a strong back.">
+
+**A financial planning platform**. Java, Spring Boot, Kafka, Redis and Angular, 2024 to 2025.
+
+**The hurdle.** More than a million accounting rows a month and 10,000 events a minute, and the river doesn't pause while you work on it.
+
+**What I did.** I split the flow into services, let Kafka carry the events and put Redis in front of the slow questions. Reports came back 70% faster.
+
+**What it taught me.** Don't try to hold the water back. Dig it better channels.
+
+*The robot gets a strong back.*
+
+<br clear="both">
+
+### 8. Two-Day Canyon
+
+<img align="right" width="132" src="art/robot-8.svg" alt="The robot, now with a hand to shake.">
+
+**A micro-lending app** for students. Java, Spring Boot, Camunda and AWS, 2025 to 2026.
+
+**The hurdle.** A small loan took two days to arrive.
+
+**What I did.** I put every card and payment provider behind one common interface, and let a workflow engine carry each loan from step to step. It now takes under five minutes.
+
+**What it taught me.** The waiting is mostly in the handovers, so build the bridge there.
+
+*The robot gets a hand to shake.*
+
+<br clear="both">
+
+### 9. Storm Pass
+
+<img align="right" width="132" src="art/robot-9.svg" alt="The robot, now with a memory.">
+
+**Payments and cards**. Kafka, PostgreSQL and the outbox pattern.
+
+**The hurdle.** The line drops, and then everything gets sent twice.
+
+**What I did.** Every service writes down what it has sent and what it has seen, across three databases. A request that arrives five times still pays once. This part of the pass sees 500,000+ requests a day.
+
+**What it taught me.** Assume every message will come late, twice or not at all, and plan for all three.
+
+*The robot gets a memory.*
+
+<br clear="both">
+
+## Leading the way
+
+Winjit, as AI Initiative Lead and SDE-2 since April 2026.
+
+<p>
+  <img width="100%" src="art/expedition-two.svg" alt="A jungle with nineteen clearings and a line that joins four of them, a camp at dusk with four small robots, and a city at night. The explorer now carries a flag.">
+</p>
+
+### 10. The Jungle With No Signs
+
+<img align="right" width="132" src="art/robot-10.svg" alt="The robot, now with a voice.">
+
+**An AI query engine** that turns plain English into SQL. Python, pgvector and graph search.
+
+**The hurdle.** 19 databases, 1,900+ tables, and nothing that says how they fit together.
+
+**What I did.** It finds the right tables by meaning, then walks a graph to work out the path between them. You ask a question and get the query.
+
+**What it taught me.** When there is no map, draw one while you walk, and let others use it.
+
+*The robot gets a voice.*
+
+<br clear="both">
+
+### 11. Camp Four
+
+<img align="right" width="132" src="art/robot-11.svg" alt="The robot, now with four small friends.">
+
+**Four AI tools** for the teams at work, built on Claude and MCP. TypeScript and Python.
+
+**The hurdle.** Days went into reading and checking.
+
+**What I did.** I built one that finds the gaps in a specification, one that writes code and tests, one that looks for security holes before every push, and one that explains a codebase and keeps its docs.
+
+**What it taught me.** A tool only counts when somebody else picks it up.
+
+*The robot gets four small friends.*
+
+<br clear="both">
+
+### 12. The City of 50,000 Lights
+
+<img align="right" width="132" src="art/robot-12.svg" alt="The robot, now with a sixth sense.">
+
+**A mobile banking app**, which is where I am now. Java, Spring Boot and React Native.
+
+**The hurdle.** More than 50,000 people, on every kind of phone.
+
+**What I did.** I lead the architecture between the phones and the bank behind them. The app sends 20% less data and 15% fewer people give up while signing up. It also notices when a phone or a visitor is not what it claims to be.
+
+**What it taught me.** Build for the phone in someone's hand, not the one on your desk.
+
+*The robot gets a sixth sense.*
+
+<br clear="both">
+
+## The kit bag
 
 <table>
   <tr><td><b>AI</b></td><td>Python, PyTorch, scikit-learn, pgvector, RAG, MCP, Claude Code</td></tr>
@@ -103,6 +285,12 @@ Older work, mostly from college.
   <tr><td><b>Frontend</b></td><td>TypeScript, React, React Native, Angular, Next.js</td></tr>
 </table>
 
-<br>
+## The edge of the map
 
-*Part-time weeb, full-time suspect.*
+<p>
+<a href="mailto:aryanshrivastav603@gmail.com">
+  <img width="100%" src="art/edge.svg" alt="The explorer and the finished robot stand where the coloured paper ends and look out over a blank map.">
+</a>
+</p>
+
+Nothing is drawn here yet. **What should it learn next?** [Tell me](mailto:aryanshrivastav603@gmail.com).
