@@ -166,13 +166,20 @@ NIT Goa, 2020 to 2024.
 
 ## The first real expedition
 
-Winjit, from June 2024. This code is private, so I can show you the map but not the ground.
+Winjit, from June 2024. This code is private, so I can show you the map but not the ground. The clips from here on are drawings of how each system works, not recordings. The payments, loans and table names in them are made up, and the big numbers are real.
 
 <p>
   <img width="100%" src="art/expedition-one.svg" alt="The explorer and the robot walk past water wheels in a river, a rope bridge over a pink canyon, and a cable car in a storm.">
 </p>
 
 ### 7. The River That Never Stops
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/planning-platform-still.webp">
+    <img width="100%" src="art/planning-platform.webp" alt="Slips of paper from five accounting books float down three channels of a river marked Kafka, turn a water wheel and fill in three reports. A counter passes one million rows a month, and queries take 70 percent less time than before.">
+  </picture>
+</p>
 
 <img align="right" width="132" src="art/robot-7.svg" alt="The robot, now with a strong back.">
 
@@ -190,6 +197,13 @@ Winjit, from June 2024. This code is private, so I can show you the map but not 
 
 ### 8. Two-Day Canyon
 
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/micro-lending-still.webp">
+    <img width="100%" src="art/micro-lending.webp" alt="A loan for 120 dollars waits on each of five rock pillars while two days pass. Then rope bridges join the pillars and it crosses in under five minutes. Vendor A is swapped for Vendor B, and the next loan crosses the same bridges.">
+  </picture>
+</p>
+
 <img align="right" width="132" src="art/robot-8.svg" alt="The robot, now with a hand to shake.">
 
 **A micro-lending app** for students. Java, Spring Boot, Camunda and AWS, 2025 to 2026.
@@ -205,6 +219,13 @@ Winjit, from June 2024. This code is private, so I can show you the map but not 
 <br clear="both">
 
 ### 9. Storm Pass
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/payments-still.webp">
+    <img width="100%" src="art/payments.webp" alt="Letters with payments hang from a cable between an outbox and an inbox while lightning knocks some of them down. The outbox sends those again, and the inbox skips the ones it has seen. Six letters sent, three payments made, none paid twice.">
+  </picture>
+</p>
 
 <img align="right" width="132" src="art/robot-9.svg" alt="The robot, now with a memory.">
 
@@ -230,6 +251,13 @@ Winjit, as AI Initiative Lead and SDE-2 since April 2026.
 
 ### 10. The Jungle With No Signs
 
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/query-engine-still.webp">
+    <img width="100%" src="art/query-engine.webp" alt="The question is: which customers missed a payment after changing phones? Three tables light up among 1,900 dots, a red path finds the loans table that joins them, and the SQL is written out.">
+  </picture>
+</p>
+
 <img align="right" width="132" src="art/robot-10.svg" alt="The robot, now with a voice.">
 
 **An AI query engine** that turns plain English into SQL. Python, pgvector and graph search.
@@ -246,13 +274,20 @@ Winjit, as AI Initiative Lead and SDE-2 since April 2026.
 
 ### 11. Camp Four
 
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/ai-tools-still.webp">
+    <img width="100%" src="art/ai-tools.webp" alt="Four small robots take turns. One finds a missing case in a specification, one stops a commit with a password in it, one turns code into a map, and one turns a document into a checked PDF.">
+  </picture>
+</p>
+
 <img align="right" width="132" src="art/robot-11.svg" alt="The robot, now with four small friends.">
 
 **Four AI tools** for the teams at work, built on Claude and MCP. TypeScript and Python.
 
 **The hurdle.** Days went into reading and checking.
 
-**What I did.** I built one that finds the gaps in a specification, one that writes code and tests, one that looks for security holes before every push, and one that explains a codebase and keeps its docs.
+**What I did.** I built one that finds the gaps in a specification, one that looks for security holes before every push, one that turns a codebase into a map you can read, and one that turns its docs into checked PDFs. A set of skills beside them writes code and tests.
 
 **What it taught me.** A tool only counts when somebody else picks it up.
 
@@ -261,6 +296,13 @@ Winjit, as AI Initiative Lead and SDE-2 since April 2026.
 <br clear="both">
 
 ### 12. The City of 50,000 Lights
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="art/mobile-banking-still.webp">
+    <img width="100%" src="art/mobile-banking.webp" alt="Three services answer a phone through one, with 20 percent less to send. Then come three checks: is it a real phone, is it a real person, and does it behave like you. City windows light up behind the number 50,000.">
+  </picture>
+</p>
 
 <img align="right" width="132" src="art/robot-12.svg" alt="The robot, now with a sixth sense.">
 
