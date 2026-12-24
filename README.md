@@ -38,7 +38,7 @@ NIT Goa, 2020 to 2024.
 
 **The hurdle.** Everything moves at once, and all of it shoots at you.
 
-**What I did.** I used no game engine, so I wrote the gravity, the bullets and the sprite animation myself. You have five hearts, and a robot takes three hits.
+**What I did.** I used no game engine, so I wrote the gravity, the bullets and the sprite animation myself. You have five hearts, and a robot takes three headshots.
 
 **What it taught me.** A world that looks alive is one loop. Read what changed, update it, draw it, and go round again.
 
@@ -180,7 +180,7 @@ Winjit, from June 2024. This code is private, so I can show you the map but not 
 
 **The hurdle.** More than a million accounting rows a month and 10,000 events a minute, and the river doesn't pause while you work on it.
 
-**What I did.** I split the flow into services, let Kafka carry the events and put Redis in front of the slow questions. Reports came back 70% faster.
+**What I did.** I split the flow into services, let Kafka carry the events and put Redis in front of the slow questions. Queries now take 70% less time.
 
 **What it taught me.** Don't try to hold the water back. Dig it better channels.
 
@@ -208,11 +208,11 @@ Winjit, from June 2024. This code is private, so I can show you the map but not 
 
 <img align="right" width="132" src="art/robot-9.svg" alt="The robot, now with a memory.">
 
-**Payments and cards**. Kafka, PostgreSQL and the outbox pattern.
+**Payments and cards**. Java, Spring Boot, Camunda and the outbox pattern.
 
 **The hurdle.** The line drops, and then everything gets sent twice.
 
-**What I did.** Every service writes down what it has sent and what it has seen, across three databases. A request that arrives five times still pays once. This part of the pass sees 500,000+ requests a day.
+**What I did.** Every service writes down what it has sent and what it has seen, across three databases. A request that arrives five times still pays once. It handles 500,000+ requests a day.
 
 **What it taught me.** Assume every message will come late, twice or not at all, and plan for all three.
 
