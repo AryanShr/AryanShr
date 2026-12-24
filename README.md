@@ -34,7 +34,7 @@ NIT Goa, 2020 to 2024.
 
 <img align="right" width="132" src="art/robot-1.svg" alt="The robot, now with a heartbeat.">
 
-**[RoboSlayer](https://github.com/AryanShr/RoboSlayer)**, a side-scrolling shooter. C and SDL2, 2022.
+**[RoboSlayer](https://github.com/AryanShr/RoboSlayer)**, a side-scrolling shooter. C and SDL2, 2022. **[Play it in your browser](https://aryanshr.github.io/#beach)**
 
 **The hurdle.** Everything moves at once, and all of it shoots at you.
 
