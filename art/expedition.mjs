@@ -82,7 +82,7 @@ ${first.svg}${second}${here.svg}`;
   });
 }
 
-const wide = draw({ w: 1200, h: 560, floor: 440, from: 60, to: 800, tall: 170, name: ['Aryan Shrivastav'], nameAt: { size: 104, x: 48, y: 128 }, line: { size: 46, x: 1152, y: 300, anchor: 1 }, edge: 0.68, me: [880, 498] });
+const wide = draw({ w: 1200, h: 560, floor: 440, from: 60, to: 800, tall: 170, name: ['Aryan Shrivastav'], nameAt: { size: 104, x: 48, y: 128 }, line: { size: 46, x: 1152, y: 224, anchor: 1 }, edge: 0.68, me: [880, 498] });
 const narrow = draw({ w: 720, h: 800, floor: 660, from: 34, to: 460, tall: 220, name: ['Aryan', 'Shrivastav'], nameAt: { size: 118, x: 36, y: 128 }, line: { size: 46, x: 684, y: 336, anchor: 1 }, edge: 0.62, me: [490, 738] });
 writeFileSync(new URL('expedition-wide.svg', import.meta.url), wide);
 writeFileSync(new URL('expedition-narrow.svg', import.meta.url), narrow);
