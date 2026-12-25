@@ -14,7 +14,7 @@ export const YELLOW = '#ffc42e';
 export const SKIN = '#c98b5e';
 
 /** One colour for each chapter, in order. The first is base camp. */
-export const CHAPTER = ['#2b3fd6', '#0e7c86', '#a93a28', '#5a1f3d', '#1b1b4b', '#b7d332', '#bfe3f2', '#1f6fb2', '#f28aa5', '#4a4e69', '#0b6e4f', '#c9a7eb', '#0b2545'];
+export const CHAPTER = ['#2b3fd6', '#0e7c86', '#a93a28', '#5a1f3d', '#1b1b4b', '#b7d332', '#1f6fb2', '#f28aa5', '#4a4e69', '#0b6e4f', '#c9a7eb', '#0b2545', '#bfe3f2'];
 
 /** Text as outlines, so it looks the same on every device. anchor: 0 left, 0.5 middle, 1 right. */
 export function text(face, string, size, x, y, fill, { anchor = 0, track = 0 } = {}) {
@@ -112,20 +112,20 @@ export function robot(know, { small = false } = {}) {
     ? `<g class="blink"><circle cx="2" cy="-94" r="10.500" fill="${PAPER}"/><circle cx="5" cy="-94" r="5" fill="${INK}"/></g>`
     : `<path d="M-12-98l8 8m0-8l-8 8M6-98l8 8m0-8l-8 8" stroke="#6b7390" stroke-width="3"/>`;
   return `<g stroke-linecap="round" stroke-linejoin="round" fill="none">
-${has(7) ? `<g class="s"><rect x="-50" y="-88" width="36" height="58" rx="7" fill="${CHAPTER[7]}"/><rect x="-54" y="-100" width="42" height="14" rx="7" fill="#9fd0f0"/><path d="M-50-66h36" stroke="#9fd0f0" stroke-width="4"/></g>` : ''}
-${has(12) ? `<path d="M0-114V-134" stroke="${INK}" stroke-width="4"/><circle cx="0" cy="-138" r="6" fill="${YELLOW}"/><path class="beat" d="M-13-151a18 18 0 0 0 0 26M13-151a18 18 0 0 1 0 26M-22-158a29 29 0 0 0 0 40M22-158a29 29 0 0 1 0 40" stroke="${YELLOW}" stroke-width="3.500"/>` : ''}
+${has(6) ? `<g class="s"><rect x="-50" y="-88" width="36" height="58" rx="7" fill="${CHAPTER[6]}"/><rect x="-54" y="-100" width="42" height="14" rx="7" fill="#9fd0f0"/><path d="M-50-66h36" stroke="#9fd0f0" stroke-width="4"/></g>` : ''}
+${has(11) ? `<path d="M0-114V-134" stroke="${INK}" stroke-width="4"/><circle cx="0" cy="-138" r="6" fill="${YELLOW}"/><path class="beat" d="M-13-151a18 18 0 0 0 0 26M13-151a18 18 0 0 1 0 26M-22-158a29 29 0 0 0 0 40M22-158a29 29 0 0 1 0 40" stroke="${YELLOW}" stroke-width="3.500"/>` : ''}
 <path d="M-13-16V-5M13-16V-5" stroke="${INK}" stroke-width="10"/><path d="M-19-3h12M8-3h12" stroke="${INK}" stroke-width="8"/>
 <path d="M-28-56q-17 10-12 30" stroke="${DARK}" stroke-width="10"/><circle cx="-39" cy="-22" r="7" fill="${INK}"/>
-${has(8) ? `<path d="M27-56q18 2 28-12" stroke="${DARK}" stroke-width="10"/><g stroke="${CHAPTER[8]}" stroke-width="6"><path d="M57-71l-3-14M60-72l5-13M63-70l11-8M56-68l-9-6"/></g><circle cx="58" cy="-69" r="8" fill="${CHAPTER[8]}"/>` : `<path d="M28-56q17 10 12 30" stroke="${DARK}" stroke-width="10"/><circle cx="39" cy="-22" r="7" fill="${INK}"/>`}
-<path class="s" d="M-31-22V-47a31 28 0 0 1 62 0V-22a10 10 0 0 1-10 10H-21a10 10 0 0 1-10-10z" fill="${RED}">${only(5) ? `<animate attributeName="fill" dur="5s" repeatCount="indefinite" values="${RED};${CHAPTER[5]};${CHAPTER[1]};${CHAPTER[8]};${RED}"/>` : ''}</path>
+${has(7) ? `<path d="M27-56q18 2 28-12" stroke="${DARK}" stroke-width="10"/><g stroke="${CHAPTER[7]}" stroke-width="6"><path d="M57-71l-3-14M60-72l5-13M63-70l11-8M56-68l-9-6"/></g><circle cx="58" cy="-69" r="8" fill="${CHAPTER[7]}"/>` : `<path d="M28-56q17 10 12 30" stroke="${DARK}" stroke-width="10"/><circle cx="39" cy="-22" r="7" fill="${INK}"/>`}
+<path class="s" d="M-31-22V-47a31 28 0 0 1 62 0V-22a10 10 0 0 1-10 10H-21a10 10 0 0 1-10-10z" fill="${RED}">${only(5) ? `<animate attributeName="fill" dur="5s" repeatCount="indefinite" values="${RED};${CHAPTER[5]};${CHAPTER[1]};${CHAPTER[7]};${RED}"/>` : ''}</path>
 ${has(5) ? `<g fill="${CHAPTER[5]}"><circle cx="-22" cy="-24" r="4.500"/><circle cx="-13" cy="-18" r="3"/><circle cx="23" cy="-47" r="4.500"/><circle cx="25" cy="-36" r="2.800"/></g>` : `<path d="M-24-58l9 7-5 7 8 6" stroke="${DARK}" stroke-width="3"/>`}
 ${has(2) ? `<rect x="-2" y="-27" width="25" height="5" rx="2" fill="${INK}"/><path d="M1-25h19v21l-3-3-3 3-3-3-3 3-3-3-4 3z" fill="${PAPER}"/><path d="M5-19h3m4 0h4M5-13h6m4 0h1" stroke="${CHAPTER[2]}" stroke-width="2.500"/>` : ''}
 ${has(1) ? `<path class="beat" d="M0-34c-15-9-12-20-5-20 3 0 5 3 5 5 0-2 2-5 5-5 7 0 10 11-5 20z" fill="${YELLOW}"/>` : `<circle cx="0" cy="-44" r="8" fill="${DARK}"/>`}
 <rect class="s" x="-26" y="-113" width="52" height="${has(4) ? 45 : 38}" rx="13" fill="${RED}"/><rect x="-19" y="-107" width="38" height="25" rx="9" fill="${INK}"/>${eye}
-${has(4) ? `<path d="M-8-77q8 7 17 0" stroke="${INK}" stroke-width="3.500"/><path d="M1-74.500h7q0 7-3.500 7t-3.500-7z" fill="${CHAPTER[8]}"/>` : ''}
-${has(9) ? `<circle cx="-25" cy="-98" r="9" fill="${CHAPTER[9]}"/><circle cx="-25" cy="-98" r="3.500" fill="${YELLOW}"/><path d="M-25-107v-6" stroke="${CHAPTER[9]}" stroke-width="4"/>` : ''}
-${has(6) ? `<path class="s" d="M-25-69q25 11 50 0l3 9q-28 13-56 0z" fill="#b3122c"/><g class="wave"><path d="M-22-62l-26 6 5 7-8 7 32-7z" fill="#b3122c"/><path d="M-39-58l3 12" stroke="${PAPER}" stroke-width="3"/></g>` : ''}
-${has(10) && !small ? `<g class="bob"><path class="s" d="M44-128h42a9 9 0 0 1 9 9v16a9 9 0 0 1-9 9H56l-14 11 3-12a9 9 0 0 1-9-8v-16a9 9 0 0 1 8-9z" fill="${CHAPTER[10]}"/><path d="M47-117h36M47-107h24" stroke="${PAPER}" stroke-width="4"/></g>` : ''}</g>`;
+${has(4) ? `<path d="M-8-77q8 7 17 0" stroke="${INK}" stroke-width="3.500"/><path d="M1-74.500h7q0 7-3.500 7t-3.500-7z" fill="${CHAPTER[7]}"/>` : ''}
+${has(8) ? `<circle cx="-25" cy="-98" r="9" fill="${CHAPTER[8]}"/><circle cx="-25" cy="-98" r="3.500" fill="${YELLOW}"/><path d="M-25-107v-6" stroke="${CHAPTER[8]}" stroke-width="4"/>` : ''}
+${has(12) ? `<path class="s" d="M-25-69q25 11 50 0l3 9q-28 13-56 0z" fill="#b3122c"/><g class="wave"><path d="M-22-62l-26 6 5 7-8 7 32-7z" fill="#b3122c"/><path d="M-39-58l3 12" stroke="${PAPER}" stroke-width="3"/></g>` : ''}
+${has(9) && !small ? `<g class="bob"><path class="s" d="M44-128h42a9 9 0 0 1 9 9v16a9 9 0 0 1-9 9H56l-14 11 3-12a9 9 0 0 1-9-8v-16a9 9 0 0 1 8-9z" fill="${CHAPTER[9]}"/><path d="M47-117h36M47-107h24" stroke="${PAPER}" stroke-width="4"/></g>` : ''}</g>`;
 }
 
 /** The four small friends it makes at Camp Four. */
